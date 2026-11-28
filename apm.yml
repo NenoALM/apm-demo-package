@@ -1,0 +1,15 @@
+name: apk-demo-package
+version: 0.1.0
+description: A pinned collection of Matt Pocock's engineering workflow skills.
+dependencies:
+  apm:
+    - mattpocock/skills/skills/engineering/grill-with-docs#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/to-spec#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/to-tickets#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/implement#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/tdd#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/code-review#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/productivity/grilling#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/domain-modeling#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/codebase-design#bbadaa631c37af594e5a05c9cefacd9956136b18
+    - mattpocock/skills/skills/engineering/setup-matt-pocock-skills#bbadaa631c37af594e5a05c9cefacd9956136b18

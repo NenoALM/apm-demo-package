@@ -1,1 +1,4 @@
-# Empty 
+/.tools/apm/
+apm_modules/
+/.agents/skills/
+/.claude/skills/
